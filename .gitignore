@@ -20,6 +20,9 @@ htmlcov/
 *.sqlite3
 *.db
 
+# Binary Excel workbook (regenerable via: py -m src.etl.exportar_bi)
+data/bi/*.xlsx
+
 # OS / IDE
 .DS_Store
 Thumbs.db
