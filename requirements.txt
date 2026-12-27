@@ -2,5 +2,7 @@ pandas>=2.2,<3.0
 openpyxl>=3.1,<4.0
 pydantic>=2.7,<3.0
 mcp>=1.2,<2.0
+plotly>=5.20,<7.0
+matplotlib>=3.8,<4.0
 pytest>=8.0,<10.0
 ruff>=0.6,<1.0

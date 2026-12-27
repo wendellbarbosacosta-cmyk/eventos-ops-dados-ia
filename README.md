@@ -1,7 +1,7 @@
 # EventosOps — Central de Dados & IA (Skills + MCP + BI)
 
 > **Projeto autoral de estudo e portfólio** por **Wendell Barbosa Costa** (`Tecnólogo em Ciência de Dados e IA — Instituto Infnet`).  
-> **Status atual:** **Fases 1, 2 e 3 concluídas (`main`)** — próxima entrega: **Fase 4 (`F4 — Painel Central de Indicadores`)**.
+> **Status atual:** **Fases 1 a 4 concluídas (`main`)** — próxima entrega: **Fase 5 (`F5 — Empacotamento Final, Capa 1280×769, CI/CD & Auditoria`)**.
 
 ---
 
@@ -11,13 +11,13 @@ Demonstrar, de forma enxuta e auditável, como estruturar uma operação integra
 
 - **Código determinístico (Python/SQL/Pydantic)** para tudo que exige exatidão: deduplicação de clientes, checagem de conflito de agenda, regras de desconto, cálculo de margem e KPIs.
 - **IA com Skills & MCP Tools** apenas onde há linguagem natural: interpretar mensagens de leads, extrair briefings estruturados e redigir propostas/resumos executivos com aprovação humana (*human-in-the-loop*).
-- **Painel central de indicadores** pronto para **Power BI**, **Looker Studio** e **Excel**, unificando funil comercial, cross-sell entre as duas empresas, ocupação de agenda e financeiro.
+- **Painel central de indicadores** pronto para **Power BI**, **Looker Studio**, **Excel** e **HTML interativo (Plotly)**, unificando funil comercial, cross-sell entre as duas empresas, ocupação de agenda e financeiro.
 
 ---
 
 ## Metodologia de Engenharia (Spec-Driven Development)
 
-Todo o projeto é construído em **fases e subfases hierárquicas** (`F1 → F1.1, F1.2, F1.3 → F2 → ...`) com diagramas **Mermaid** versionados em texto antes de escrever código — mantendo escopo controlado, zero *AI Slop* e testes automatizados em cada entrega.
+Todo o projeto é construído em **fases e subfases hierárquicas** (`F1 → F1.1, F1.2, F1.3 → F2 → ...`) com diagramas **Mermaid** versionados em texto antes de escrever código — mantendo escopo controlado, zero *AI Slop*, prova visual real e testes automatizados em cada entrega.
 
 ## Status por Fase
 
@@ -26,8 +26,21 @@ Todo o projeto é construído em **fases e subfases hierárquicas** (`F1 → F1.
 | **F1** | Arquitetura híbrida, modelo relacional (6 tabelas + 8 KPIs) e roadmap | Concluída (`main`, PR #1) |
 | **F2** | Schema SQLite com constraints, seed determinístico (12 meses), testes `pytest` e exportador BI | Concluída (`main`, PR #2) |
 | **F3** | Contratos Pydantic, servidor MCP (4 tools determinísticas), 3 Skills Markdown, demo *human-in-the-loop* e evals | Concluída (`main`, PR #3) |
-| **F4** | Dashboard executivo consolidado (Plotly HTML + guia Power BI / Looker Studio) | Próxima |
-| **F5** | README executivo final, capa `1280×769` e CI/CD (GitHub Actions) | Planejada |
+| **F4** | Painel executivo Plotly HTML, guia Power BI / Looker Studio (DAX) e 4 gráficos PNG 300 DPI | Concluída (`main`, PR #4) |
+| **F5** | README executivo final, capa `1280×769`, CI/CD (GitHub Actions) e auditoria independente | Próxima |
+
+## Painel Central & Gráficos (`outputs/`)
+
+- **[`outputs/painel_eventos_executivo.html`](outputs/painel_eventos_executivo.html)** — Dashboard interativo consolidado (8 KPI cards + 6 gráficos Plotly + tabela comparativa por empresa).
+- **[`docs/GUIA_POWERBI_LOOKER.md`](docs/GUIA_POWERBI_LOOKER.md)** — Passo a passo de importação no **Power BI Desktop** (com medidas DAX) e **Looker Studio** + tabela de auditoria.
+
+![Receita, Custos e Margem Mensal](outputs/graficos/01_receita_margem_mensal.png)
+
+![Desempenho por Canal e Conversão](outputs/graficos/02_desempenho_canais_conversao.png)
+
+![Ocupação da Agenda de Fins de Semana](outputs/graficos/03_ocupacao_agenda_heatmap.png)
+
+![Comparativo de Empresas e Cross-Sell](outputs/graficos/04_comparativo_empresas_cross_sell.png)
 
 ## Documentação & Skills
 
@@ -73,10 +86,13 @@ python -m src.etl.exportar_bi
 # 4. Rodar demonstração ponta a ponta (Skills + MCP + Human-in-the-Loop)
 python -m src.demo_fluxo_hibrido
 
-# 5. Iniciar servidor MCP (stdio)
+# 5. Gerar dashboard HTML interativo (Plotly) + 4 gráficos PNG (300 DPI)
+python -m src.bi.gerar_painel
+
+# 6. Iniciar servidor MCP (stdio)
 python -m src.mcp_server.server
 
-# 6. Rodar toda a suíte de testes e lint
+# 7. Rodar toda a suíte de testes e lint
 pytest -v
 ruff check src tests
 ```
