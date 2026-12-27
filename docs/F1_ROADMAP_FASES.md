@@ -31,7 +31,7 @@ flowchart TD
 
 ## 2. Detalhamento das Fases e Critérios de Pronto
 
-### Fase 1 — Arquitetura, Modelo de Dados & Roadmap *(Concluída — aguardando revisão)*
+### Fase 1 — Arquitetura, Modelo de Dados & Roadmap *(Concluída — PR #1)*
 | Subfase | Entrega | Arquivos | Critério objetivo de pronto |
 | :--- | :--- | :--- | :--- |
 | **F1.1** | Arquitetura em 3 camadas, matriz IA vs. determinístico e contratos Skills/MCP | `docs/F1_ARQUITETURA.md` | Diagramas Mermaid válidos e 100% das responsabilidades separadas |
@@ -40,7 +40,7 @@ flowchart TD
 
 ---
 
-### Fase 2 — Camada de Dados & Seed Realista *(Próxima)*
+### Fase 2 — Camada de Dados & Seed Realista *(Concluída — PR #2)*
 | Subfase | Entrega | Arquivos previstos | Critério objetivo de pronto |
 | :--- | :--- | :--- | :--- |
 | **F2.1** | Schema SQLite com PK/FK, constraints de unicidade e índices | `src/db/schema.sql`, `src/db/database.py` | Banco sobe limpo e rejeita telefone duplicado e choque de agenda |
@@ -49,7 +49,7 @@ flowchart TD
 
 ---
 
-### Fase 3 — Skills & MCP Tools Determinísticas
+### Fase 3 — Skills & MCP Tools Determinísticas *(Concluída — PR #3)*
 | Subfase | Entrega | Arquivos previstos | Critério objetivo de pronto |
 | :--- | :--- | :--- | :--- |
 | **F3.1** | Contratos `Pydantic` + servidor MCP expondo as 4 tools determinísticas | `src/mcp_server/schemas.py`, `src/mcp_server/tools.py`, `src/mcp_server/server.py` | Todas as 4 tools passam em testes unitários (`pytest`) com dados reais do seed |
@@ -58,7 +58,7 @@ flowchart TD
 
 ---
 
-### Fase 4 — Painel Central de Indicadores
+### Fase 4 — Painel Central de Indicadores *(Concluída — PR #4)*
 | Subfase | Entrega | Arquivos previstos | Critério objetivo de pronto |
 | :--- | :--- | :--- | :--- |
 | **F4.1** | Dashboard executivo consolidado das 2 empresas (HTML interativo via Plotly + guia passo a passo de conexão no Power BI e Looker Studio) | `src/bi/gerar_painel.py`, `outputs/painel_eventos_executivo.html`, `docs/GUIA_POWERBI_LOOKER.md` | Exibe os 8 KPIs batendo 100% com as queries SQL |
@@ -66,7 +66,7 @@ flowchart TD
 
 ---
 
-### Fase 5 — Empacotamento de Portfólio
+### Fase 5 — Empacotamento de Portfólio *(Concluída — PR #5)*
 | Subfase | Entrega | Arquivos previstos | Critério objetivo de pronto |
 | :--- | :--- | :--- | :--- |
 | **F5.1** | README executivo atualizado, capa `1280×769`, workflow CI (GitHub Actions rodando `pytest` + `ruff`) e revisão final | `README.md`, `.github/workflows/ci.yml`, `outputs/capa_eventos_ops_1280x769.png` | CI verde, zero credenciais/chaves versionadas, narrativa clara para clientes e recrutadores |

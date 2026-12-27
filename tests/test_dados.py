@@ -63,7 +63,7 @@ def _inserir_base_minima(conn: sqlite3.Connection) -> tuple[int, int, int]:
 
 
 def test_normalizacao_telefone_e_email() -> None:
-    assert normalizar_telefone("(61) 99688-5215") == "5561996885215"
+    assert normalizar_telefone("(61) 99999-1234") == "5561999991234"
     assert normalizar_telefone("+55 11 98888-7777") == "5511988887777"
     assert normalizar_email("  Cliente@Exemplo.COM.BR ") == "cliente@exemplo.com.br"
     with pytest.raises(ValueError):

@@ -65,3 +65,11 @@ def test_gerar_graficos_portfolio_300_dpi(tmp_path: Path) -> None:
             assert altura >= 1000, f"{caminho.name}: altura baixa ({altura})"
             dpi = img.info.get("dpi", (0, 0))
             assert dpi[0] >= 299, f"{caminho.name}: DPI abaixo de 300 ({dpi})"
+
+
+def test_capa_portfolio_dimensoes_exatas() -> None:
+    capa_path = Path(__file__).resolve().parents[1] / "outputs" / "capa_eventos_ops_1280x769.png"
+    assert capa_path.exists(), f"Capa ausente: {capa_path}"
+    assert capa_path.stat().st_size > 50_000
+    with Image.open(capa_path) as img:
+        assert img.size == (1280, 769), f"Dimensão inesperada da capa: {img.size}"
