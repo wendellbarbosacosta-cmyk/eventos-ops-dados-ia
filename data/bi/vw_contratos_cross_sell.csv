@@ -1,0 +1,128 @@
+contrato_id,ano_mes_evento,data_evento,data_fechamento,empresa,cliente_id,cliente,cidade,canal_origem,tipo_evento,pacote,valor_bruto,desconto_pct,valor_liquido,custo_direto_estimado,margem_estimada_valor,margem_estimada_pct,status_contrato,cross_sell
+6,2026-02,2026-02-07,2026-02-04,Estúdio Lumina,12,Fernanda Santos Pinto,Curitiba,WhatsApp,Casamento,Completo,7924.17,5.0,7527.96,4248.83,3279.13,43.56,Realizado,Nao
+13,2026-04,2026-04-12,2026-02-20,Harmonia Viva,20,Juliana Pereira Santana,São Paulo,Indicacao,Casamento,Premium,9751.73,8.7,8903.33,6045.43,2857.9,32.1,Realizado,Sim
+14,2026-04,2026-04-12,2026-02-22,Estúdio Lumina,20,Juliana Pereira Santana,São Paulo,Indicacao,Casamento,Premium,12031.17,12.8,10491.18,6624.75,3866.43,36.85,Realizado,Sim
+23,2026-04,2026-04-19,2026-03-30,Estúdio Lumina,40,Mateus Mendes Ferreira,Belo Horizonte,Indicacao,Casamento,Essencial,5064.47,13.4,4385.83,2740.58,1645.25,37.51,Realizado,Sim
+24,2026-04,2026-04-19,2026-03-26,Harmonia Viva,40,Mateus Mendes Ferreira,Belo Horizonte,Indicacao,Casamento,Completo,6865.98,9.7,6199.98,4308.76,1891.22,30.5,Realizado,Sim
+19,2026-04,2026-04-25,2026-03-17,Estúdio Lumina,33,Carolina Castro Moraes,Ribeirão Preto,Instagram,Casamento,Essencial,5192.74,0.0,5192.74,3062.24,2130.5,41.03,Realizado,Nao
+29,2026-04,2026-04-25,2026-04-25,Estúdio Lumina,53,Camila Gomes Santana,Campinas,Google,Debutante,Essencial,5102.73,3.0,4949.65,2807.96,2141.69,43.27,Realizado,Nao
+9,2026-05,2026-05-02,2026-01-25,Harmonia Viva,14,Juliana Souza Duarte,Ribeirão Preto,Instagram,Casamento,Completo,7094.68,3.0,6881.84,3934.57,2947.27,42.83,Realizado,Nao
+16,2026-05,2026-05-10,2026-04-02,Harmonia Viva,31,Thiago Martins Melo,Taguatinga,Indicacao,Debutante,Essencial,4304.66,11.4,3813.93,2525.61,1288.32,33.78,Realizado,Sim
+17,2026-05,2026-05-10,2026-04-04,Estúdio Lumina,31,Thiago Martins Melo,Taguatinga,Indicacao,Debutante,Completo,8289.39,11.6,7327.82,4346.53,2981.29,40.68,Realizado,Sim
+2,2026-05,2026-05-16,2026-01-31,Harmonia Viva,6,Mateus Lima Ferreira,Brasília,Indicacao,Casamento,Essencial,4023.97,3.0,3903.25,2359.42,1543.83,39.55,Realizado,Nao
+27,2026-05,2026-05-24,2026-04-28,Harmonia Viva,51,Thiago Nogueira Barbosa,Ribeirão Preto,Google,Casamento,Essencial,4271.28,13.8,3681.84,2417.46,1264.38,34.34,Realizado,Sim
+28,2026-05,2026-05-24,2026-04-30,Estúdio Lumina,51,Thiago Nogueira Barbosa,Ribeirão Preto,Indicacao,Casamento,Essencial,5385.62,9.0,4900.91,2846.53,2054.38,41.92,Realizado,Sim
+20,2026-05,2026-05-30,2026-03-13,Harmonia Viva,34,Juliana Carvalho Dias,Belo Horizonte,WhatsApp,Debutante,Completo,6773.74,13.6,5852.51,4139.52,1712.99,29.27,Realizado,Sim
+21,2026-05,2026-05-30,2026-03-18,Estúdio Lumina,34,Juliana Carvalho Dias,Belo Horizonte,Indicacao,Debutante,Premium,11952.08,8.3,10960.06,6585.65,4374.41,39.91,Realizado,Sim
+31,2026-05,2026-05-31,2026-04-12,Estúdio Lumina,58,Igor Cardoso Mendes,Goiânia,Google,Debutante,Essencial,5228.93,5.0,4967.48,2746.05,2221.43,44.72,Realizado,Nao
+45,2026-05,2026-05-31,2026-05-04,Harmonia Viva,85,Mariana Barbosa Teixeira,Belo Horizonte,WhatsApp,Debutante,Completo,7154.22,7.5,6617.65,4233.25,2384.4,36.03,Realizado,Nao
+47,2026-05,2026-05-31,2026-05-15,Estúdio Lumina,88,Eduardo Gomes Ramos,Brasília,Indicacao,Casamento,Essencial,4988.9,6.8,4649.65,2963.73,1685.92,36.26,Realizado,Sim
+48,2026-05,2026-05-31,2026-05-09,Harmonia Viva,88,Eduardo Gomes Ramos,Brasília,Indicacao,Casamento,Essencial,4286.32,13.5,3707.67,2577.51,1130.16,30.48,Realizado,Sim
+3,2026-07,2026-07-26,2026-01-16,Harmonia Viva,7,Gabriel Souza Cardoso,São Paulo,WhatsApp,Casamento,Premium,10093.07,11.7,8912.18,5929.87,2982.31,33.46,Realizado,Sim
+4,2026-07,2026-07-26,2026-01-28,Estúdio Lumina,7,Gabriel Souza Cardoso,São Paulo,Indicacao,Casamento,Completo,7542.68,10.9,6720.53,4179.29,2541.24,37.81,Realizado,Sim
+15,2026-08,2026-08-01,2026-02-08,Estúdio Lumina,21,Lucas Ribeiro Ribeiro,Brasília,WhatsApp,Casamento,Completo,8361.45,0.0,8361.45,4160.28,4201.17,50.24,Realizado,Nao
+25,2026-08,2026-08-02,2026-03-19,Estúdio Lumina,41,Igor Pinto Silva,São Paulo,WhatsApp,Debutante,Essencial,5321.81,5.0,5055.72,2967.51,2088.21,41.3,Realizado,Nao
+56,2026-08,2026-08-02,2026-07-12,Estúdio Lumina,109,Eduardo Monteiro Moreira,Curitiba,Instagram,Debutante,Completo,7874.25,0.0,7874.25,4198.47,3675.78,46.68,Realizado,Nao
+57,2026-08,2026-08-15,2026-07-03,Harmonia Viva,114,Rodrigo Ramos Oliveira,Goiânia,Google,Casamento,Premium,10276.07,9.2,9330.67,5752.03,3578.64,38.35,Realizado,Sim
+58,2026-08,2026-08-15,2026-06-26,Estúdio Lumina,114,Rodrigo Ramos Oliveira,Goiânia,Indicacao,Casamento,Essencial,5244.29,8.3,4809.01,2747.88,2061.13,42.86,Realizado,Sim
+42,2026-08,2026-08-22,2026-06-03,Harmonia Viva,82,Pedro Santana Ramos,Taguatinga,Indicacao,Casamento,Completo,6878.98,7.3,6376.81,4187.17,2189.64,34.34,Realizado,Sim
+43,2026-08,2026-08-22,2026-06-06,Estúdio Lumina,82,Pedro Santana Ramos,Taguatinga,Indicacao,Casamento,Completo,8102.52,10.2,7276.06,4476.39,2799.67,38.48,Realizado,Sim
+70,2026-08,2026-08-22,2026-07-29,Estúdio Lumina,134,Ricardo Ferreira Costa,Taguatinga,WhatsApp,Casamento,Completo,7646.8,7.0,7111.52,4401.27,2710.25,38.11,Realizado,Sim
+71,2026-08,2026-08-22,2026-07-31,Harmonia Viva,134,Ricardo Ferreira Costa,Taguatinga,Indicacao,Casamento,Essencial,4242.92,6.2,3979.86,2582.15,1397.71,35.12,Realizado,Sim
+78,2026-08,2026-08-29,2026-08-20,Estúdio Lumina,154,Sabrina Mendes Freitas,Campinas,Instagram,Debutante,Completo,8252.76,5.0,7840.12,4601.91,3238.21,41.3,Realizado,Nao
+61,2026-09,2026-09-05,2026-06-25,Harmonia Viva,118,Ana Almeida Dias,Goiânia,Instagram,Casamento,Completo,7116.37,5.0,6760.55,4259.04,2501.51,37.0,Realizado,Nao
+63,2026-09,2026-09-05,2026-06-18,Estúdio Lumina,121,Luana Moraes Gomes,Goiânia,Instagram,Casamento,Premium,12198.71,11.2,10832.45,6468.86,4363.59,40.28,Realizado,Sim
+64,2026-09,2026-09-05,2026-06-24,Harmonia Viva,121,Luana Moraes Gomes,Goiânia,Indicacao,Casamento,Essencial,4343.16,12.7,3791.58,2461.69,1329.89,35.07,Realizado,Sim
+18,2026-09,2026-09-06,2026-04-06,Harmonia Viva,32,Carolina Pereira Dias,Uberlândia,Instagram,Casamento,Essencial,4147.07,7.5,3836.04,2447.31,1388.73,36.2,Cancelado,Nao
+74,2026-09,2026-09-06,2026-08-24,Estúdio Lumina,147,Juliana Pereira Ferreira,São Paulo,Google,Debutante,Completo,7673.98,10.5,6868.21,4490.86,2377.35,34.61,Realizado,Nao
+75,2026-09,2026-09-06,2026-08-18,Harmonia Viva,147,Juliana Pereira Ferreira,São Paulo,Indicacao,Debutante,Essencial,4423.14,8.7,4038.33,2448.76,1589.57,39.36,Cancelado,Nao
+87,2026-09,2026-09-12,2026-09-12,Estúdio Lumina,176,Eduarda Rocha Gomes,Uberlândia,Instagram,Casamento,Essencial,5536.68,6.4,5182.33,2941.28,2241.05,43.24,Realizado,Sim
+88,2026-09,2026-09-12,2026-09-12,Harmonia Viva,176,Eduarda Rocha Gomes,Uberlândia,Indicacao,Casamento,Completo,7258.07,9.0,6604.84,3926.79,2678.05,40.55,Realizado,Sim
+22,2026-09,2026-09-13,2026-04-05,Harmonia Viva,39,Eduardo Santana Freitas,Brasília,WhatsApp,Casamento,Essencial,4098.69,10.0,3688.82,2394.86,1293.96,35.08,Realizado,Nao
+10,2026-09,2026-09-19,2026-02-26,Harmonia Viva,16,Larissa Moraes Teixeira,Goiânia,Instagram,Debutante,Completo,6830.26,0.0,6830.26,4004.86,2825.4,41.37,Realizado,Nao
+41,2026-09,2026-09-19,2026-06-07,Estúdio Lumina,80,Diego Freitas Monteiro,Curitiba,WhatsApp,Casamento,Completo,8065.92,0.0,8065.92,4396.49,3669.43,45.49,Cancelado,Nao
+79,2026-09,2026-09-19,2026-08-29,Estúdio Lumina,156,Henrique Pereira Mendes,Campinas,Google,Casamento,Essencial,5555.53,6.1,5216.64,2866.66,2349.98,45.05,Realizado,Sim
+80,2026-09,2026-09-19,2026-08-30,Harmonia Viva,156,Henrique Pereira Mendes,Campinas,Indicacao,Casamento,Completo,6815.12,6.6,6365.32,3957.92,2407.4,37.82,Realizado,Sim
+81,2026-09,2026-09-19,2026-08-31,Estúdio Lumina,157,Eduarda Duarte Santana,Taguatinga,Indicacao,Debutante,Essencial,5154.37,5.0,4896.65,2996.93,1899.72,38.8,Realizado,Nao
+39,2026-09,2026-09-26,2026-05-11,Harmonia Viva,76,Juliana Cardoso Rocha,Águas Claras,Instagram,Casamento,Essencial,4052.07,3.0,3930.51,2569.0,1361.51,34.64,Realizado,Nao
+94,2026-09,2026-09-26,2026-09-16,Harmonia Viva,188,Caio Pinto Santana,Goiânia,Google,Debutante,Essencial,4279.05,10.6,3825.47,2591.38,1234.09,32.26,Realizado,Sim
+95,2026-09,2026-09-26,2026-09-17,Estúdio Lumina,188,Caio Pinto Santana,Goiânia,Indicacao,Debutante,Essencial,5261.59,9.9,4740.69,2959.7,1780.99,37.57,Realizado,Sim
+54,2026-09,2026-09-27,2026-06-17,Estúdio Lumina,103,Felipe Martins Souza,São Paulo,Google,Casamento,Completo,8304.23,3.0,8055.1,4425.24,3629.86,45.06,Realizado,Nao
+35,2026-10,2026-10-03,2026-04-21,Harmonia Viva,64,Rafaela Costa Duarte,Curitiba,Indicacao,Casamento,Premium,9927.98,10.0,8935.18,5850.88,3084.3,34.52,Realizado,Nao
+76,2026-10,2026-10-03,2026-08-23,Estúdio Lumina,150,Luana Almeida Lima,Uberlândia,Indicacao,Debutante,Essencial,5553.78,12.6,4854.0,2944.03,1909.97,39.35,Realizado,Nao
+77,2026-10,2026-10-03,2026-08-18,Harmonia Viva,150,Luana Almeida Lima,Uberlândia,Indicacao,Debutante,Completo,6551.58,12.0,5765.39,4240.19,1525.2,26.45,Cancelado,Nao
+26,2026-10,2026-10-04,2026-03-16,Harmonia Viva,43,Lucas Santana Santana,Belo Horizonte,Indicacao,Casamento,Essencial,4012.91,7.5,3711.94,2542.44,1169.5,31.51,Realizado,Nao
+34,2026-10,2026-10-04,2026-05-10,Harmonia Viva,63,Rodrigo Teixeira Moraes,Ribeirão Preto,Instagram,Debutante,Completo,7014.63,0.0,7014.63,4179.05,2835.58,40.42,Realizado,Nao
+1,2026-10,2026-10-11,2026-02-01,Harmonia Viva,4,Sabrina Castro Melo,Campinas,Instagram,Casamento,Completo,6755.39,0.0,6755.39,4344.68,2410.71,35.69,Realizado,Nao
+59,2026-10,2026-10-11,2026-06-30,Estúdio Lumina,117,Gabriela Teixeira Teixeira,São Paulo,Instagram,Casamento,Essencial,5266.17,11.2,4676.36,3042.45,1633.91,34.94,Realizado,Sim
+60,2026-10,2026-10-11,2026-07-08,Harmonia Viva,117,Gabriela Teixeira Teixeira,São Paulo,Indicacao,Casamento,Premium,10233.8,13.4,8862.47,5849.7,3012.77,33.99,Realizado,Sim
+5,2026-10,2026-10-17,2026-01-28,Harmonia Viva,9,Pedro Almeida Nogueira,Águas Claras,Google,Casamento,Essencial,4115.76,7.5,3807.08,2380.84,1426.24,37.46,Realizado,Nao
+44,2026-10,2026-10-17,2026-05-19,Harmonia Viva,83,Marcelo Barbosa Ribeiro,Goiânia,Instagram,Casamento,Premium,10562.09,10.0,9505.88,5616.9,3888.98,40.91,Realizado,Nao
+36,2026-10,2026-10-18,2026-04-19,Harmonia Viva,67,Rafael Barros Ramos,Goiânia,Instagram,Casamento,Completo,6705.02,0.0,6705.02,4252.61,2452.41,36.58,Realizado,Nao
+51,2026-10,2026-10-18,2026-05-07,Harmonia Viva,99,Beatriz Freitas Dias,Uberlândia,Google,Casamento,Essencial,4460.29,0.0,4460.29,2449.18,2011.11,45.09,Realizado,Nao
+85,2026-10,2026-10-25,2026-09-27,Harmonia Viva,169,Isabela Moraes Silva,Brasília,Google,Casamento,Essencial,4363.17,0.0,4363.17,2627.46,1735.71,39.78,Realizado,Nao
+99,2026-10,2026-10-25,2026-10-14,Harmonia Viva,200,Patrícia Oliveira Santos,Curitiba,Google,Debutante,Essencial,4492.99,7.5,4156.02,2351.24,1804.78,43.43,Realizado,Nao
+62,2026-10,2026-10-31,2026-06-11,Estúdio Lumina,119,Larissa Vieira Silva,Goiânia,Google,Casamento,Essencial,5275.65,3.0,5117.38,3002.1,2115.28,41.34,Realizado,Nao
+92,2026-10,2026-10-31,2026-10-01,Estúdio Lumina,185,Daniela Teixeira Ramos,Águas Claras,Indicacao,Casamento,Essencial,5250.3,6.2,4924.78,2944.67,1980.11,40.21,Realizado,Sim
+93,2026-10,2026-10-31,2026-10-11,Harmonia Viva,185,Daniela Teixeira Ramos,Águas Claras,Indicacao,Casamento,Completo,6860.04,8.1,6304.38,3982.74,2321.64,36.83,Realizado,Sim
+46,2026-11,2026-11-01,2026-05-14,Estúdio Lumina,86,Eduarda Pereira Silva,Águas Claras,Google,Casamento,Essencial,5003.18,0.0,5003.18,2797.53,2205.65,44.08,Realizado,Nao
+69,2026-11,2026-11-01,2026-07-29,Estúdio Lumina,133,Pedro Barros Carvalho,Curitiba,Google,Casamento,Completo,7846.29,5.0,7453.98,4374.87,3079.11,41.31,Realizado,Nao
+11,2026-11,2026-11-07,2026-02-22,Estúdio Lumina,18,Igor Pereira Gomes,Águas Claras,Instagram,Casamento,Premium,11310.79,7.4,10473.79,6292.07,4181.72,39.93,Realizado,Sim
+12,2026-11,2026-11-07,2026-02-21,Harmonia Viva,18,Igor Pereira Gomes,Águas Claras,Indicacao,Casamento,Completo,7030.98,9.5,6363.04,4317.8,2045.24,32.14,Realizado,Sim
+65,2026-11,2026-11-07,2026-07-15,Harmonia Viva,123,Fernanda Silva Pereira,Curitiba,Instagram,Casamento,Premium,10293.5,5.0,9778.82,5914.82,3864.0,39.51,Realizado,Nao
+89,2026-11,2026-11-07,2026-09-19,Estúdio Lumina,177,Sabrina Teixeira Moreira,Campinas,Instagram,Casamento,Premium,11334.04,5.0,10767.34,6677.73,4089.61,37.98,Realizado,Nao
+37,2026-11,2026-11-08,2026-06-06,Harmonia Viva,73,Marcelo Dias Dias,Brasília,Indicacao,Casamento,Premium,10338.4,13.9,8901.36,6196.49,2704.87,30.39,Realizado,Sim
+38,2026-11,2026-11-08,2026-06-03,Estúdio Lumina,73,Marcelo Dias Dias,Brasília,Indicacao,Casamento,Completo,8215.81,12.9,7155.97,4502.8,2653.17,37.08,Realizado,Sim
+67,2026-11,2026-11-08,2026-07-07,Harmonia Viva,128,Carolina Moraes Rocha,Goiânia,Instagram,Casamento,Premium,10095.32,11.2,8964.64,6035.05,2929.59,32.68,Realizado,Sim
+68,2026-11,2026-11-08,2026-07-12,Estúdio Lumina,128,Carolina Moraes Rocha,Goiânia,Indicacao,Casamento,Completo,8034.32,8.1,7383.54,4476.37,2907.17,39.37,Realizado,Sim
+7,2026-11,2026-11-14,2026-01-11,Estúdio Lumina,13,Lucas Carvalho Souza,São Paulo,Instagram,Casamento,Completo,8181.44,8.0,7526.92,4259.81,3267.11,43.41,Realizado,Sim
+8,2026-11,2026-11-14,2026-01-11,Harmonia Viva,13,Lucas Carvalho Souza,São Paulo,Indicacao,Casamento,Premium,10314.53,5.1,9788.49,5815.31,3973.18,40.59,Realizado,Sim
+100,2026-11,2026-11-15,2026-10-12,Harmonia Viva,203,Felipe Moreira Ferreira,Uberlândia,Google,Casamento,Completo,6581.26,3.0,6383.82,3916.87,2466.95,38.64,Realizado,Nao
+102,2026-11,2026-11-15,2026-11-07,Estúdio Lumina,214,Sabrina Freitas Castro,Goiânia,Google,Casamento,Premium,11291.86,10.0,10162.67,6602.65,3560.02,35.03,Realizado,Nao
+86,2026-11,2026-11-21,2026-09-21,Estúdio Lumina,175,Felipe Gomes Ramos,Águas Claras,Google,Casamento,Completo,8356.24,5.0,7938.43,4401.88,3536.55,44.55,Realizado,Nao
+119,2026-11,2026-11-21,2026-11-18,Estúdio Lumina,243,André Oliveira Lima,São Paulo,Instagram,Casamento,Completo,8255.11,7.5,7635.98,4622.93,3013.05,39.46,Realizado,Nao
+50,2026-11,2026-11-22,2026-05-08,Estúdio Lumina,97,Pedro Nogueira Santana,Belo Horizonte,Indicacao,Debutante,Completo,7602.37,3.0,7374.3,4401.76,2972.54,40.31,Cancelado,Nao
+66,2026-11,2026-11-22,2026-07-17,Estúdio Lumina,126,Rafael Nogueira Pinto,Campinas,Indicacao,Casamento,Completo,8314.1,3.0,8064.68,4232.31,3832.37,47.52,Realizado,Nao
+101,2026-11,2026-11-22,2026-10-22,Estúdio Lumina,212,Eduarda Teixeira Duarte,Campinas,Indicacao,Debutante,Premium,12447.15,0.0,12447.15,6581.35,5865.8,47.13,Realizado,Nao
+117,2026-11,2026-11-22,2026-11-05,Harmonia Viva,240,Sabrina Souza Pinto,Ribeirão Preto,WhatsApp,Casamento,Premium,10061.75,0.0,10061.75,6250.68,3811.07,37.88,Realizado,Nao
+118,2026-11,2026-11-22,2026-11-13,Harmonia Viva,241,Letícia Rocha Barros,Belo Horizonte,Indicacao,Casamento,Essencial,4212.09,10.0,3790.88,2403.38,1387.5,36.6,Realizado,Nao
+49,2026-11,2026-11-28,2026-06-02,Harmonia Viva,93,Eduarda Moreira Barbosa,Goiânia,Google,Casamento,Completo,6685.61,3.0,6485.04,4013.97,2471.07,38.1,Realizado,Nao
+52,2026-11,2026-11-28,2026-05-12,Harmonia Viva,100,Patrícia Souza Cardoso,Belo Horizonte,Instagram,Casamento,Completo,7163.86,10.0,6447.47,4286.94,2160.53,33.51,Realizado,Nao
+55,2026-11,2026-11-28,2026-07-02,Estúdio Lumina,105,Rafaela Freitas Moreira,Uberlândia,Indicacao,Casamento,Essencial,5365.98,0.0,5365.98,2791.07,2574.91,47.99,Cancelado,Nao
+82,2026-11,2026-11-28,2026-09-21,Estúdio Lumina,159,Patrícia Almeida Dias,Campinas,Instagram,Debutante,Premium,11845.53,7.5,10957.12,6639.22,4317.9,39.41,Realizado,Nao
+91,2026-11,2026-11-28,2026-09-28,Estúdio Lumina,183,Camila Lima Costa,Brasília,WhatsApp,Casamento,Completo,7852.41,5.0,7459.79,4447.19,3012.6,40.38,Realizado,Nao
+30,2026-11,2026-11-29,2026-05-05,Estúdio Lumina,54,Tatiana Dias Moreira,Taguatinga,Indicacao,Debutante,Completo,7525.64,0.0,7525.64,4270.35,3255.29,43.26,Cancelado,Nao
+53,2026-11,2026-11-29,2026-07-07,Estúdio Lumina,101,Rodrigo Melo Pereira,Goiânia,Google,Casamento,Completo,8348.83,10.0,7513.95,4432.91,3081.04,41.0,Realizado,Nao
+113,2026-11,2026-11-29,2026-11-12,Estúdio Lumina,230,Luana Mendes Teixeira,São Paulo,WhatsApp,Casamento,Essencial,5103.36,12.5,4465.44,2761.21,1704.23,38.16,Realizado,Sim
+114,2026-11,2026-11-29,2026-11-18,Harmonia Viva,230,Luana Mendes Teixeira,São Paulo,Indicacao,Casamento,Premium,9560.38,9.8,8623.46,5680.27,2943.19,34.13,Realizado,Sim
+115,2026-11,2026-11-29,2026-11-28,Harmonia Viva,236,Rafael Monteiro Almeida,São Paulo,WhatsApp,Casamento,Completo,7106.2,0.0,7106.2,4008.03,3098.17,43.6,Realizado,Nao
+83,2026-12,2026-12-05,2026-09-23,Estúdio Lumina,166,Eduardo Teixeira Dias,Uberlândia,Google,Debutante,Completo,7825.16,8.6,7152.2,4516.69,2635.51,36.85,Realizado,Sim
+84,2026-12,2026-12-05,2026-09-21,Harmonia Viva,166,Eduardo Teixeira Dias,Uberlândia,Indicacao,Debutante,Essencial,4308.86,12.4,3774.56,2621.4,1153.16,30.55,Realizado,Sim
+90,2026-12,2026-12-05,2026-10-01,Harmonia Viva,178,Daniela Ribeiro Castro,Taguatinga,Google,Casamento,Completo,6670.46,10.0,6003.41,4191.47,1811.94,30.18,Realizado,Nao
+112,2026-12,2026-12-05,2026-11-19,Estúdio Lumina,229,Camila Cardoso Duarte,Belo Horizonte,WhatsApp,Debutante,Essencial,5236.85,5.0,4975.01,2966.76,2008.25,40.37,Realizado,Nao
+103,2026-12,2026-12-06,2026-10-18,Harmonia Viva,218,Thiago Melo Pinto,Curitiba,Instagram,Casamento,Essencial,4348.42,11.3,3857.05,2388.82,1468.23,38.07,Realizado,Sim
+104,2026-12,2026-12-06,2026-10-12,Estúdio Lumina,218,Thiago Melo Pinto,Curitiba,Indicacao,Casamento,Essencial,5130.27,7.6,4740.37,2856.31,1884.06,39.74,Realizado,Sim
+105,2026-12,2026-12-06,2026-11-02,Harmonia Viva,219,Lucas Nogueira Silva,Taguatinga,Indicacao,Casamento,Completo,6986.45,0.0,6986.45,4170.81,2815.64,40.3,Realizado,Nao
+116,2026-12,2026-12-06,2026-11-22,Estúdio Lumina,238,Eduardo Lima Teixeira,Uberlândia,Instagram,Casamento,Completo,8443.14,5.0,8020.98,4204.18,3816.8,47.59,Realizado,Nao
+72,2026-12,2026-12-12,2026-09-08,Estúdio Lumina,138,Camila Monteiro Freitas,Ribeirão Preto,Indicacao,Debutante,Essencial,5181.59,13.9,4461.35,3073.98,1387.37,31.1,Realizado,Sim
+73,2026-12,2026-12-12,2026-09-04,Harmonia Viva,138,Camila Monteiro Freitas,Ribeirão Preto,Indicacao,Debutante,Premium,10485.77,9.9,9447.68,5779.13,3668.55,38.83,Realizado,Sim
+109,2026-12,2026-12-12,2026-12-02,Harmonia Viva,225,Tatiana Melo Melo,Campinas,Google,Casamento,Completo,7068.71,13.4,6121.5,3916.7,2204.8,36.02,Realizado,Sim
+110,2026-12,2026-12-12,2026-11-29,Estúdio Lumina,225,Tatiana Melo Melo,Campinas,Indicacao,Casamento,Essencial,5364.43,8.3,4919.18,2888.37,2030.81,41.28,Realizado,Sim
+32,2026-12,2026-12-13,2026-04-21,Harmonia Viva,59,Vinícius Barros Carvalho,Goiânia,Instagram,Debutante,Completo,6769.95,9.5,6126.8,4264.01,1862.79,30.4,Realizado,Sim
+33,2026-12,2026-12-13,2026-04-21,Estúdio Lumina,59,Vinícius Barros Carvalho,Goiânia,Indicacao,Debutante,Premium,12156.19,8.7,11098.6,6706.18,4392.42,39.58,Realizado,Sim
+106,2026-12,2026-12-13,2026-11-20,Estúdio Lumina,221,Gabriela Costa Freitas,Águas Claras,WhatsApp,Casamento,Completo,7983.19,7.4,7392.43,4637.26,2755.17,37.27,Realizado,Sim
+107,2026-12,2026-12-13,2026-11-18,Harmonia Viva,221,Gabriela Costa Freitas,Águas Claras,Indicacao,Casamento,Completo,7150.56,12.0,6292.49,4100.21,2192.28,34.84,Realizado,Sim
+122,2026-12,2026-12-19,2026-12-19,Harmonia Viva,253,Helena Lima Vieira,Ribeirão Preto,Instagram,Casamento,Essencial,4310.76,0.0,4310.76,2373.94,1936.82,44.93,Realizado,Nao
+126,2026-12,2026-12-19,2026-12-13,Estúdio Lumina,266,Marcelo Nogueira Gomes,São Paulo,Google,Casamento,Completo,7594.64,5.0,7214.91,4449.04,2765.87,38.34,Realizado,Nao
+40,2026-12,2026-12-20,2026-05-19,Estúdio Lumina,77,Mateus Lima Rocha,Campinas,Instagram,Casamento,Completo,8106.31,10.0,7295.68,4576.63,2719.05,37.27,Realizado,Nao
+96,2026-12,2026-12-20,2026-10-11,Harmonia Viva,195,Tatiana Ramos Dias,Brasília,Indicacao,Debutante,Completo,7055.05,7.9,6497.7,4123.48,2374.22,36.54,Realizado,Sim
+97,2026-12,2026-12-20,2026-10-20,Estúdio Lumina,195,Tatiana Ramos Dias,Brasília,Indicacao,Debutante,Completo,8232.69,6.2,7722.26,4478.77,3243.49,42.0,Realizado,Sim
+98,2026-12,2026-12-20,2026-10-12,Harmonia Viva,197,Juliana Cardoso Rocha,Águas Claras,Instagram,Casamento,Premium,9844.13,5.0,9351.92,6030.46,3321.46,35.52,Realizado,Nao
+111,2026-12,2026-12-26,2026-11-27,Harmonia Viva,227,Carolina Pereira Mendes,Campinas,Instagram,Casamento,Completo,6795.46,10.0,6115.91,4279.37,1836.54,30.03,Confirmado,Nao
+124,2026-12,2026-12-26,2026-12-18,Estúdio Lumina,258,Igor Dias Teixeira,Goiânia,WhatsApp,Casamento,Essencial,5388.77,10.0,4849.89,2957.74,1892.15,39.01,Confirmado,Nao
+125,2026-12,2026-12-26,2026-12-20,Harmonia Viva,259,Bruno Melo Carvalho,Curitiba,Indicacao,Casamento,Premium,10289.61,3.0,9980.92,5628.2,4352.72,43.61,Pendente,Nao
+127,2026-12,2026-12-26,2026-12-26,Harmonia Viva,267,Pedro Vieira Carvalho,Águas Claras,Instagram,Casamento,Premium,9551.18,0.0,9551.18,5637.2,3913.98,40.98,Confirmado,Nao
+108,2026-12,2026-12-27,2026-12-03,Harmonia Viva,223,Helena Moraes Santos,Belo Horizonte,WhatsApp,Casamento,Completo,7190.54,5.0,6831.01,4200.02,2630.99,38.52,Confirmado,Nao
+120,2026-12,2026-12-27,2026-11-20,Harmonia Viva,248,Luana Mendes Castro,Taguatinga,Instagram,Casamento,Completo,6587.2,5.0,6257.84,4323.25,1934.59,30.91,Confirmado,Nao
+121,2026-12,2026-12-27,2026-11-16,Estúdio Lumina,249,Tatiana Souza Moreira,Belo Horizonte,Indicacao,Casamento,Essencial,5416.08,10.0,4874.47,3059.07,1815.4,37.24,Confirmado,Nao
+123,2026-12,2026-12-27,2026-12-19,Estúdio Lumina,255,Bruno Oliveira Mendes,Ribeirão Preto,Instagram,Casamento,Essencial,5271.11,0.0,5271.11,3056.97,2214.14,42.01,Confirmado,Nao
