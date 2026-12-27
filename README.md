@@ -1,38 +1,47 @@
 # EventosOps — Central de Dados & IA (Skills + MCP + BI)
 
-> **Projeto autoral de estudo e portfólio** por **Wendell Barbosa Costa** (`Tecnólogo em Ciência de Dados e IA — Instituto Infnet`).  
-> **Status atual:** **Fases 1 a 4 concluídas (`main`)** — próxima entrega: **Fase 5 (`F5 — Empacotamento Final, Capa 1280×769, CI/CD & Auditoria`)**.
+![EventosOps — Central de Dados & IA](outputs/capa_eventos_ops_1280x769.png)
+
+[![CI — EventosOps](https://github.com/wendellbarbosacosta-cmyk/eventos-ops-dados-ia/actions/workflows/ci.yml/badge.svg)](https://github.com/wendellbarbosacosta-cmyk/eventos-ops-dados-ia/actions/workflows/ci.yml)
+![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-14B8A6)
+
+> **Case autoral de estudo e portfólio** por **Wendell Barbosa Costa** (`Tecnólogo em Ciência de Dados e Inteligência Artificial — Instituto Infnet`).  
+> Todos os registros são **sintéticos e determinísticos** (`seed=42`, ano-base `2026`). Nenhuma chave de API externa é necessária para reproduzir os testes, a demonstração ou os painéis.
 
 ---
 
-## Objetivo do Projeto
+## Resumo Executivo
 
-Demonstrar, de forma enxuta e auditável, como estruturar uma operação integrada de **duas empresas de eventos complementares** (**Estúdio Lumina — Fotografia & Filmagem** e **Harmonia Viva — Música ao Vivo**) usando uma arquitetura **híbrida de Dados + IA**:
+Pequenas empresas de eventos costumam operar com planilhas soltas, agendas separadas e mensagens perdidas no WhatsApp — gerando risco de *double-booking*, perda de vendas conjuntas e pouca visibilidade de margem real.
 
-- **Código determinístico (Python/SQL/Pydantic)** para tudo que exige exatidão: deduplicação de clientes, checagem de conflito de agenda, regras de desconto, cálculo de margem e KPIs.
-- **IA com Skills & MCP Tools** apenas onde há linguagem natural: interpretar mensagens de leads, extrair briefings estruturados e redigir propostas/resumos executivos com aprovação humana (*human-in-the-loop*).
-- **Painel central de indicadores** pronto para **Power BI**, **Looker Studio**, **Excel** e **HTML interativo (Plotly)**, unificando funil comercial, cross-sell entre as duas empresas, ocupação de agenda e financeiro.
+O **EventosOps** demonstra uma arquitetura enxuta e auditável para centralizar **duas operações complementares** (**Estúdio Lumina — Fotografia & Filmagem** e **Harmonia Viva — Música ao Vivo**), separando rigorosamente **regras exatas em código determinístico** de **tarefas em linguagem natural com IA**.
 
 ---
 
-## Metodologia de Engenharia (Spec-Driven Development)
+## Por que esta arquitetura funciona (Determinístico vs. IA)
 
-Todo o projeto é construído em **fases e subfases hierárquicas** (`F1 → F1.1, F1.2, F1.3 → F2 → ...`) com diagramas **Mermaid** versionados em texto antes de escrever código — mantendo escopo controlado, zero *AI Slop*, prova visual real e testes automatizados em cada entrega.
+- **Código determinístico (`SQLite` + `Python` + `Pydantic v2`):** deduplicação por telefone normalizado, bloqueio de choque de agenda via índice único parcial (`idx_agenda_sem_choque`), cálculo de margem, trava de desconto automático (`> 10%`) e os 8 KPIs.
+- **IA com Skills & MCP (`FastMCP` + 3 Skills Markdown):** interpretação de mensagens, extração estruturada sem inventar campos ausentes e redação de propostas/resumos executivos com pausa obrigatória de aprovação humana (*human-in-the-loop*).
+- **Camada Analítica pronta para BI:** 4 views CSV (`utf-8-sig`), workbook Excel formatado, dashboard HTML interativo (Plotly), 4 gráficos 300 DPI e guia com medidas **DAX** para **Power BI Desktop** e **Looker Studio**.
 
-## Status por Fase
+---
 
-| Fase | Entrega | Status |
+## Principais Resultados do Case (2026, `seed=42`)
+
+| # | KPI | Resultado |
 | :--- | :--- | :--- |
-| **F1** | Arquitetura híbrida, modelo relacional (6 tabelas + 8 KPIs) e roadmap | Concluída (`main`, PR #1) |
-| **F2** | Schema SQLite com constraints, seed determinístico (12 meses), testes `pytest` e exportador BI | Concluída (`main`, PR #2) |
-| **F3** | Contratos Pydantic, servidor MCP (4 tools determinísticas), 3 Skills Markdown, demo *human-in-the-loop* e evals | Concluída (`main`, PR #3) |
-| **F4** | Painel executivo Plotly HTML, guia Power BI / Looker Studio (DAX) e 4 gráficos PNG 300 DPI | Concluída (`main`, PR #4) |
-| **F5** | README executivo final, capa `1280×769`, CI/CD (GitHub Actions) e auditoria independente | Próxima |
+| **1** | Taxa de Conversão do Funil | **44,72%** |
+| **2** | Receita Bruta / Custos / Margem Líquida | **R$ 802.907,37** / R$ 492.773,50 / **R$ 310.133,87 (38,63%)** |
+| **3** | Ticket Médio (120 contratos válidos) | **R$ 6.690,89** |
+| **4** | Cross-Sell Foto + Música | **30,43%** (28/92 clientes ativos) |
+| **5** | Ocupação da Agenda (fins de semana) | **28,61%** (119/416 slots) |
+| **6** | Tempo Médio de 1ª Resposta | **60,1 min** |
+| **7** | Inadimplência sobre Vencidos | **9,13%** (R$ 70.594,58 / R$ 773.254,27) |
+| **8** | Melhor Canal por Receita Líquida | **Indicação — R$ 315.712,31 (68,83% conv.)** |
 
-## Painel Central & Gráficos (`outputs/`)
-
-- **[`outputs/painel_eventos_executivo.html`](outputs/painel_eventos_executivo.html)** — Dashboard interativo consolidado (8 KPI cards + 6 gráficos Plotly + tabela comparativa por empresa).
-- **[`docs/GUIA_POWERBI_LOOKER.md`](docs/GUIA_POWERBI_LOOKER.md)** — Passo a passo de importação no **Power BI Desktop** (com medidas DAX) e **Looker Studio** + tabela de auditoria.
+- **Dashboard interativo:** [`outputs/painel_eventos_executivo.html`](outputs/painel_eventos_executivo.html)
+- **Guia Power BI & Looker Studio (DAX + tabela de auditoria):** [`docs/GUIA_POWERBI_LOOKER.md`](docs/GUIA_POWERBI_LOOKER.md)
 
 ![Receita, Custos e Margem Mensal](outputs/graficos/01_receita_margem_mensal.png)
 
@@ -42,57 +51,80 @@ Todo o projeto é construído em **fases e subfases hierárquicas** (`F1 → F1.
 
 ![Comparativo de Empresas e Cross-Sell](outputs/graficos/04_comparativo_empresas_cross_sell.png)
 
-## Documentação & Skills
+---
 
-- **[`docs/F1_ARQUITETURA.md`](docs/F1_ARQUITETURA.md)** — Matriz *Determinístico vs. IA*, arquitetura em 3 camadas e contratos de Skills/MCP.
-- **[`docs/F1_MODELO_DADOS.md`](docs/F1_MODELO_DADOS.md)** — Diagrama `erDiagram` (6 tabelas), regras de integridade e os **8 KPIs**.
-- **[`docs/F1_ROADMAP_FASES.md`](docs/F1_ROADMAP_FASES.md)** — Grafo de dependências (`F1`–`F5`) e critérios objetivos de pronto.
-- **[`skills/qualificacao-lead.md`](skills/qualificacao-lead.md)** · **[`skills/proposta-eventos.md`](skills/proposta-eventos.md)** · **[`skills/resumo-executivo-kpis.md`](skills/resumo-executivo-kpis.md)** — Regras em Markdown e proibições explícitas da camada de IA.
+## Estrutura do Repositório
 
-## Servidor MCP (`src/mcp_server/`)
+```text
+eventos-ops-dados-ia/
+├── .github/workflows/ci.yml      # CI (Ruff + pipeline + Pytest)
+├── data/bi/                      # 4 views CSV (utf-8-sig) prontas para BI
+├── docs/                         # Specs F1 (Mermaid) + Guia Power BI/Looker
+├── outputs/                      # Capa 1280x769, HTML Plotly e 4 PNGs 300 DPI
+├── skills/                       # 3 Skills Markdown com regras invioláveis
+├── src/
+│   ├── db/                       # schema.sql, database.py e seed_dados.py
+│   ├── etl/                      # exportar_bi.py (CSVs + Excel formatado)
+│   ├── mcp_server/               # schemas.py (Pydantic), tools.py e server.py
+│   ├── bi/                       # gerar_painel.py (Plotly + Matplotlib 300 DPI)
+│   └── demo_fluxo_hibrido.py     # Demo local ponta a ponta (HITL)
+├── tests/                        # 21 testes (schema, seed, evals MCP e painel)
+├── pyproject.toml                # Configuração Pytest e Ruff
+└── requirements.txt
+```
 
-| Tool MCP | Tipo | Função |
+## Mapa das 5 Fases Concluídas (`Spec-Driven Development`)
+
+| Fase | Entrega | PR |
 | :--- | :--- | :--- |
-| `consultar_disponibilidade_agenda` | Somente leitura | Checa equipes livres e conflitos em uma data |
-| `registrar_ou_atualizar_lead` | Escrita deduplicada | Normaliza telefone/e-mail, reaproveita `cliente_id` e sinaliza campos faltantes |
+| **F1** | [`F1_ARQUITETURA.md`](docs/F1_ARQUITETURA.md), [`F1_MODELO_DADOS.md`](docs/F1_MODELO_DADOS.md) e [`F1_ROADMAP_FASES.md`](docs/F1_ROADMAP_FASES.md) | PR #1 |
+| **F2** | Schema SQLite, seed determinístico (12 meses), exportador ETL (`data/bi/*.csv` + `.xlsx`) e `pytest` | PR #2 |
+| **F3** | Contratos Pydantic, servidor `FastMCP` (4 tools), 3 Skills em [`skills/`](skills/), demo HITL e evals | PR #3 |
+| **F4** | Painel Plotly HTML, guia Power BI/Looker (DAX), 4 gráficos 300 DPI e prova visual | PR #4 |
+| **F5** | Capa `1280×769`, README executivo, workflow CI (GitHub Actions) e auditoria independente | PR #5 |
+
+### As 4 Tools do Servidor MCP (`src/mcp_server/`)
+
+| Tool MCP | Tipo | Responsabilidade |
+| :--- | :--- | :--- |
+| `consultar_disponibilidade_agenda` | Somente leitura | Lista equipes livres e conflitos confirmados/bloqueados |
+| `registrar_ou_atualizar_lead` | Escrita deduplicada | Normaliza telefone/e-mail, reaproveita `cliente_id` e aponta campos faltantes |
 | `criar_orcamento_evento` | Simulação pura | Calcula valores/margem, detecta cross-sell e trava descontos `> 10%` |
-| `consultar_kpis_empresas` | Somente leitura | Retorna os 8 KPIs exatos com comparativo entre as 2 empresas |
+| `consultar_kpis_empresas` | Somente leitura | Retorna os 8 KPIs exatos + comparativo entre as duas empresas |
 
-## Views Prontas para BI (`data/bi/`)
-
-| Arquivo | Conteúdo |
-| :--- | :--- |
-| [`data/bi/vw_funil_comercial.csv`](data/bi/vw_funil_comercial.csv) | Leads, tempos de resposta e conversão por mês, empresa e canal |
-| [`data/bi/vw_contratos_cross_sell.csv`](data/bi/vw_contratos_cross_sell.csv) | Receita líquida, descontos, margem estimada e flag de cross-sell |
-| [`data/bi/vw_ocupacao_agenda.csv`](data/bi/vw_ocupacao_agenda.csv) | Capacidade de fins de semana vs. reservas confirmadas por equipe |
-| [`data/bi/vw_fluxo_financeiro.csv`](data/bi/vw_fluxo_financeiro.csv) | Receitas, custos, inadimplência e margem líquida mensal |
-
-> O workbook Excel formatado (`data/bi/eventos_ops_bi.xlsx`, 5 abas) e os bancos SQLite (`data/*.db`) são ignorados no Git e regenerados localmente.
+---
 
 ## Como Executar Localmente
 
-> No Windows com Microsoft Store alias ativo, substitua `python` por `py`.
+> No Windows com alias da Microsoft Store ativo, use `py` no lugar de `python`.
 
 ```bash
 # 1. Instalar dependências
 pip install -r requirements.txt
 
-# 2. Gerar banco SQLite determinístico (12 meses de 2026, seed=42)
+# 2. Gerar banco SQLite determinístico (2026, seed=42)
 python -m src.db.seed_dados
 
-# 3. Exportar as 4 views CSV + workbook Excel formatado para data/bi/
+# 3. Exportar 4 CSVs + workbook Excel (5 abas formatadas em data/bi/)
 python -m src.etl.exportar_bi
 
 # 4. Rodar demonstração ponta a ponta (Skills + MCP + Human-in-the-Loop)
 python -m src.demo_fluxo_hibrido
 
-# 5. Gerar dashboard HTML interativo (Plotly) + 4 gráficos PNG (300 DPI)
+# 5. Regerar dashboard HTML interativo + 4 gráficos PNG (300 DPI)
 python -m src.bi.gerar_painel
 
 # 6. Iniciar servidor MCP (stdio)
 python -m src.mcp_server.server
 
-# 7. Rodar toda a suíte de testes e lint
-pytest -v
+# 7. Validar lint e testes automatizados
 ruff check src tests
+pytest -v
 ```
+
+---
+
+## Licença & Autoria
+
+Distribuído sob licença **MIT** ([`LICENSE`](LICENSE)).  
+Desenvolvido por **Wendell Barbosa Costa** — Tecnólogo em Ciência de Dados e Inteligência Artificial (**Instituto Infnet**).
